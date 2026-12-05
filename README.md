@@ -6,10 +6,7 @@ Codex と Claude Code で利用できる Git 操作用プラグインです。
 
 - `plugin.json`: Agent Plugins 1.0 のポータブルマニフェスト
 - `.claude-plugin/plugin.json`: Claude Code 用マニフェスト
-- `skills/git-operations/`: 配布される Skill とその参照資料
-- ルートの `SKILL.md` と `references/`: 既存のSkill配布形態との互換性を保つ正本
-
-Skill本文と参照資料を変更した場合は、プラグイン用の `skills/git-operations/` にも同じ変更を反映してください。
+- `skills/git-operations/`: 配布する Skill と参照資料
 
 ## インストール
 
