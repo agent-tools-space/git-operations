@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "git-operations",
+  "version": "0.1.0",
+  "description": "Git branch, commit, push, and pull request workflows guided by repository rules and the user's authorization."
+}

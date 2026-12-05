@@ -1,0 +1,5 @@
+{
+  "name": "git-operations",
+  "version": "0.1.0",
+  "description": "Gitのbranch、commit、push、pull request作業を、リポジトリの規約とユーザーの許可に沿って進めるSkillを提供します。"
+}
