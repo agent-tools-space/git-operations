@@ -83,11 +83,11 @@ gh stack add <new-child>
 - 確認に使う`view --json`内部の情報同期は、この独立した同期コマンドとは区別する。
 
 - `submit`はstack全体のpush、pull requestの作成、既存のpull requestのbase変更、GitHub上のstackの作成・更新をまとめて行う。
-- stack全体の公開を明示的に依頼された場合も、実行前にSkill本文のpushの条件と[pull requestの規約と手順](pull-request-rules.md)を必ず読み、両方を適用する。
+- stack全体の公開を明示的に依頼された場合も、実行前に[pushの規約と手順](push-rules.md)と[pull requestの規約と手順](pull-request-rules.md)を必ず読み、両方を適用する。
 - そのうえで、各branchの送信範囲と依頼外のcommit、各pull requestのbase/head、タイトル、本文、下書き状態を確認する。
 
 - v0.1.0の`submit`は内部でfetchしたSHAを`--force-with-lease`の期待値に使い、書き換え前に記録したremote先端のSHAを固定して渡せない。
-- 公開済み履歴を書き換えたbranchでは`submit`を使わず、[push手順](../SKILL.md#push)の固定した期待値によるpushをbranchごとに行い、許可されたpull request操作を個別に行う。
+- 公開済み履歴を書き換えたbranchでは`submit`を使わず、[履歴を書き換えたbranchの公開](push-rules.md#履歴を書き換えたbranchの公開)に従って固定した期待値によるpushをbranchごとに行い、許可されたpull request操作を個別に行う。
 - 他の公開コマンドも、記録した期待値を固定できなければ履歴書き換えの公開には使わない。
 
 - v0.1.0の`submit`は、非対話端末では`--auto`と同様に編集画面を省略してタイトルを自動生成し、`--open`を指定しなければ新しいpull requestを下書きで作成する。
